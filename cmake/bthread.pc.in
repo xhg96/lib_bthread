@@ -1,0 +1,11 @@
+prefix=@CMAKE_INSTALL_PREFIX@
+exec_prefix=${prefix}
+libdir=${exec_prefix}/lib
+includedir=${prefix}/include
+
+Name: bthread
+Description: A standalone coroutine library extracted from brpc
+Version: @PROJECT_VERSION@
+Libs: -L${libdir} -lbthread
+Libs.private: -lgflags -lpthread -ldl -lrt
+Cflags: -I${includedir}
